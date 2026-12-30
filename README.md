@@ -20,13 +20,13 @@ Stock **Moto Launcher** ported from **Motorola Signature 27 (`wukong`)** and tes
 ---
 
 ## 📥 Download
-Grab the latest `v1.0` file from the **[Releases](../../releases)** page.
+Grab the latest `v24` file from the **[Releases](../../releases)** page.
 
 ---
 
 ## 🛠️ Installation
 1. Download the file from **Releases**.
-2. Install the `.apk` directly (or flash the `.zip` via Magisk / KernelSU-Next / APatch and reboot).
+2. Flash the `.zip` via Magisk / KernelSU-Next / APatch and reboot).
 3. Set **Moto App Launcher** as your default home app in **Settings -> Apps -> Default apps**.
 
 ---
